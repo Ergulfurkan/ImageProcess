@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\ImageProcessingUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88C0E3BC-244E-E7F6-21A9-997C0E614F04}|ImageProcessingUI\\ImageProcessingUI.csproj|c:\\users\\hp\\source\\repos\\imageprocessingui\\imageprocessingui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C0E3BC-244E-E7F6-21A9-997C0E614F04}|ImageProcessingUI\\ImageProcessingUI.csproj|solutionrelative:imageprocessingui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88C0E3BC-244E-E7F6-21A9-997C0E614F04}|ImageProcessingUI\\ImageProcessingUI.csproj|c:\\users\\hp\\source\\repos\\imageprocessingui\\imageprocessingui\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88C0E3BC-244E-E7F6-21A9-997C0E614F04}|ImageProcessingUI\\ImageProcessingUI.csproj|solutionrelative:imageprocessingui\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A10F64E4-FF10-407B-AEAC-A210D1A4326D}|ImageProcessingUI\\ImageProcessingUI.csproj|C:\\Users\\HP\\source\\repos\\ImageProcessingUI\\imageprocessingui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A10F64E4-FF10-407B-AEAC-A210D1A4326D}|ImageProcessingUI\\ImageProcessingUI.csproj|solutionrelative:imageprocessingui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DB.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ImageProcessingUI\\ImageProcessingUI\\DB.cs",
+              "RelativeDocumentMoniker": "ImageProcessingUI\\DB.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ImageProcessingUI\\ImageProcessingUI\\DB.cs",
+              "RelativeToolTip": "ImageProcessingUI\\DB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T11:26:07.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ImageProcessingUI\\ImageProcessingUI\\Form1.cs",
+              "RelativeDocumentMoniker": "ImageProcessingUI\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ImageProcessingUI\\ImageProcessingUI\\Form1.cs",
+              "RelativeToolTip": "ImageProcessingUI\\Form1.cs",
+              "ViewState": "AgIAANgAAAAAAAAAAAAowAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T11:00:21.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ImageProcessingUI\\ImageProcessingUI\\Form1.cs",
+              "RelativeDocumentMoniker": "ImageProcessingUI\\Form1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ImageProcessingUI\\ImageProcessingUI\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "ImageProcessingUI\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T10:53:17.05Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
